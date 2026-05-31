@@ -1,10 +1,10 @@
-# 🤖 AI-Genius — JWT Auth & RBAC Backend
+#  AI-Genius — JWT Auth & RBAC Backend
 
 Secure, stateless authentication and authorization subsystem for the AI-Genius SaaS platform. Built with **Node.js**, **Express**, and **JWT**.
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 ai-genius/
@@ -25,7 +25,7 @@ ai-genius/
 │       └── aiRoutes.js
 ├── postman/
 │   └── AI-Genius.postman_collection.json
-├── .env                            # ⚠️ Never commit this
+├── .env                            #  Never commit this
 ├── .env.example                    # Commit this instead
 ├── .gitignore
 └── package.json
@@ -33,7 +33,7 @@ ai-genius/
 
 ---
 
-## ⚙️ Setup in VS Code (Step-by-Step)
+##  Setup in VS Code (Step-by-Step)
 
 ### Step 1 — Open the project in VS Code
 ```bash
@@ -69,8 +69,8 @@ npm start
 
 You should see:
 ```
-✅ Mock database initialized with seed users
-🚀 AI-Genius Auth Server running on http://localhost:3000
+ Mock database initialized with seed users
+ AI-Genius Auth Server running on http://localhost:3000
 ```
 
 ### Step 5 — Test with Postman
@@ -81,7 +81,7 @@ You should see:
 
 ---
 
-## 🔑 Test Accounts (Pre-seeded)
+##  Test Accounts (Pre-seeded)
 
 | Role         | Email                     | Password     |
 |--------------|---------------------------|--------------|
@@ -91,7 +91,7 @@ You should see:
 
 ---
 
-## 📡 API Endpoints
+##  API Endpoints
 
 ### Auth
 | Method | Endpoint             | Description                        |
@@ -109,7 +109,7 @@ You should see:
 
 ---
 
-## 🔄 Full Workflow
+##  Full Workflow
 
 ```
 1. POST /api/auth/login          → Get access token (15m) + refresh cookie (7d)
@@ -123,20 +123,20 @@ You should see:
 
 ---
 
-## 🔐 Security Features
+##  Security Features
 
-- ✅ Passwords hashed with **bcrypt** (salt rounds = 10)
-- ✅ Access Token: **15 minutes**, sent in response body
-- ✅ Refresh Token: **7 days**, stored in `httpOnly; Secure; SameSite=Strict` cookie
-- ✅ Refresh token **whitelist** (revoked on logout)
-- ✅ JWT payload contains only `id`, `email`, `role` — **no passwords**
-- ✅ Secrets managed via **dotenv** / `.env`
-- ✅ Centralized error handling with proper **401/403** status codes
-- ✅ RBAC via composable `restrictTo(...roles)` middleware
+-  Passwords hashed with **bcrypt** (salt rounds = 10)
+-  Access Token: **15 minutes**, sent in response body
+-  Refresh Token: **7 days**, stored in `httpOnly; Secure; SameSite=Strict` cookie
+-  Refresh token **whitelist** (revoked on logout)
+-  JWT payload contains only `id`, `email`, `role` — **no passwords**
+-  Secrets managed via **dotenv** / `.env`
+-  Centralized error handling with proper **401/403** status codes
+-  RBAC via composable `restrictTo(...roles)` middleware
 
 ---
 
-## 📦 Dependencies
+##  Dependencies
 
 | Package        | Purpose                        |
 |----------------|--------------------------------|
